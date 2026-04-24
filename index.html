@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPSC AI MCQ Master</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-theme="rajasthan">
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Your Smart Study Partner</p>
+          <h1>RPSC AI MCQ Master</h1>
+          <p class="subtitle">
+            Practice, test, and improve with AI-generated quizzes anytime,
+            anywhere.
+          </p>
+        </div>
+        <div class="founder">Built by <strong>Click Craft</strong></div>
+      </header>
+
+      <section class="intro-card">
+        <h2>Welcome Intro</h2>
+        <p>
+          आपकी तैयारी का स्मार्ट साथी! AI-powered adaptive quizzes for Rajasthan
+          GK, Indian GK, Math, Science, Hindi, English, and Reasoning.
+        </p>
+      </section>
+
+      <section class="controls">
+        <div class="control-block">
+          <label for="themeSelect">Theme</label>
+          <select id="themeSelect">
+            <option value="rajasthan">Rajasthan Culture (Default)</option>
+            <option value="ocean">Ocean Blue</option>
+            <option value="forest">Forest Green</option>
+            <option value="sunset">Sunset Orange</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="signup-card">
+        <h2>Create Your Study Account</h2>
+        <form id="signupForm">
+          <div class="grid">
+            <label>
+              Full Name
+              <input type="text" id="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" id="email" required />
+            </label>
+            <label>
+              Password
+              <input type="password" id="password" minlength="6" required />
+            </label>
+            <label>
+              Target Subject
+              <select id="subject">
+                <option>Rajasthan GK</option>
+                <option>Indian GK</option>
+                <option>Mathematics</option>
+                <option>Science</option>
+                <option>Hindi</option>
+                <option>English</option>
+                <option>Reasoning</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit">Sign Up & Start Quiz</button>
+          <p id="status" class="status"></p>
+        </form>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
